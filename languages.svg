@@ -134,16 +134,16 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3d6ac9; 
-  width: 95.526%;
+  width: 95.500%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 2.288%;
+  width: 2.301%;
 " class="progress-item"></span><span style="
   background-color: #d0b68c; 
-  width: 1.551%;
+  width: 1.563%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 0.472%;
+  width: 0.474%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
   width: 0.091%;
@@ -251,7 +251,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Lean</span>
-  <span class="percent">95.53%</span>
+  <span class="percent">95.50%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -267,7 +267,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">2.29%</span>
+  <span class="percent">2.30%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -283,7 +283,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rocq Prover</span>
-  <span class="percent">1.55%</span>
+  <span class="percent">1.56%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
