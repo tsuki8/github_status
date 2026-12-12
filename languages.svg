@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3d6ac9; 
-  width: 95.454%;
+  width: 95.394%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 2.303%;
+  width: 2.302%;
 " class="progress-item"></span><span style="
   background-color: #d0b68c; 
-  width: 1.585%;
+  width: 1.584%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 0.468%;
-" class="progress-item"></span><span style="
-  background-color: #89e051; 
-  width: 0.091%;
+  width: 0.469%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 0.058%;
+  width: 0.120%;
+" class="progress-item"></span><span style="
+  background-color: #89e051; 
+  width: 0.090%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
   width: 0.012%;
@@ -251,7 +251,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Lean</span>
-  <span class="percent">95.45%</span>
+  <span class="percent">95.39%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -305,6 +305,22 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #e34c26;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">HTML</span>
+  <span class="percent">0.12%</span>
+</li>
+<li style="animation-delay: 900ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #89e051;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -316,22 +332,6 @@ div.ellipsis {
   ></path></svg>
   <span class="lang">Shell</span>
   <span class="percent">0.09%</span>
-</li>
-<li style="animation-delay: 900ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #e34c26;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">HTML</span>
-  <span class="percent">0.06%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
